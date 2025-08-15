@@ -1,0 +1,20 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <title>Printing Random Numbers</title>
+    </head>
+
+    <body>
+        <h1>Printing Random Numbers</h1>
+        <script>
+            let count = 1;
+            let limit = 10;
+
+            while (count <= limit) {
+                let randomNum = Math.floor(Math.random() * 100) + 1; 
+                document.write(count + ") " + randomNum + "<br>");;
+                count++;
+            }
+        </script>
+    </body>
+</html>
